@@ -101,11 +101,23 @@ body{
   letter-spacing:-0.03em;
 }
 .handle{
-  margin:2px 0 11px;
+  margin:2px 0 4px;
   font-size:13.5px;
   font-weight:600;
   color:var(--accent-text);
 }
+.email-link{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  margin:0 0 11px;
+  font-size:12.5px;
+  font-weight:500;
+  color:var(--muted);
+  text-decoration:none;
+}
+.email-link:hover{color:var(--accent-text)}
+.email-link svg{width:13px;height:13px;flex:0 0 auto}
 .bio{
   margin:0;
   font-size:14.5px;
@@ -280,6 +292,10 @@ body{
     </div>
     <h1 class="name">이필</h1>
     <p class="handle">@feelfill.zip</p>
+    <a class="email-link" href="mailto:feelfillzip@gmail.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      <span>feelfillzip@gmail.com</span>
+    </a>
     <p class="bio">인생도 바이브, 코딩도 바이브<br>필 꽂히면 입으로 앱 빚는 할망코더</p>
     <span class="subnote">필 꽂힐 때마다 하나씩 계속 빚어서 올려요</span>
   </header>
